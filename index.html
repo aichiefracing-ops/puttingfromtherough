@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Putting From The Rough</title><meta name="description" content="Home of the #1 award winning golf arcade show. Funny videos, The Big Lou Show and Savage Golf."><link rel="icon" href="pftr.webp">
+<style>
+:root{--hot:#1e90ff;--hot-text:#58b0ff;--glow:#1e90ff55;--ink:#000;--panel:#0b0e13;--line:#262c36;--chrome:#e9edf2;--dim:#a3adba;--on-hot:#000}
+body.savage{--hot:#b8ff06;--hot-text:#b8ff06;--glow:#b8ff0440;--panel:#0b0d08;--line:#2a3020;--dim:#a9b09c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:62px}
+body{margin:0;background:var(--ink);color:var(--chrome);font:17px/1.55 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3,.big{font-family:Impact,"Haettenschweiler","Arial Narrow Bold","Roboto Condensed","Arial Black",sans-serif;font-weight:400;font-style:italic;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:.01em}
+h2{font-size:clamp(34px,5vw,56px)}h3{font-size:25px}
+p{margin:0}a{color:inherit}button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.draft{background:#ffd21f;color:#000;text-align:center;font-size:14px;font-weight:600;padding:7px 14px}
+header{position:sticky;top:0;z-index:5;background:#000;border-bottom:2px solid var(--hot)}
+header .wrap{display:flex;align-items:stretch;justify-content:space-between;gap:16px;min-height:58px}
+.brand{font-family:Impact,"Arial Narrow Bold","Roboto Condensed",sans-serif;font-style:italic;font-size:22px;text-decoration:none;align-self:center;white-space:nowrap}
+.tabs{display:flex}.tabs a{display:flex;align-items:center;padding:0 20px;text-decoration:none;font-weight:700;white-space:nowrap;min-height:44px}
+.tabs a[aria-current=page]{background:var(--hot);color:var(--on-hot)}
+[hidden]{display:none!important}
+.hero{position:relative;text-align:center;padding:26px 0 54px;background:radial-gradient(ellipse 60% 55% at 50% 42%,var(--glow),transparent 70%)}
+.hero img{display:block;width:min(860px,100%);height:auto;margin:0 auto;mix-blend-mode:lighten}
+.savage .hero img{width:min(700px,100%)}img[alt='Savage Golf']{-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
+.hero h1{font-size:clamp(28px,4.4vw,46px);margin-top:18px}.hero p{max-width:56ch;margin:12px auto 0;color:var(--dim)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;font-weight:700;text-decoration:none;border:2px solid var(--hot);transform:skewX(-10deg)}
+.btn>span{transform:skewX(10deg)}.btn.fill{background:var(--hot);color:var(--on-hot)}.btn:hover{box-shadow:0 0 22px var(--glow)}
+section{padding:56px 0}.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 24px;margin-bottom:26px}.top p{color:var(--dim);max-width:52ch}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vid{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:16/10;padding:18px;text-decoration:none;background:linear-gradient(160deg,#0c3a70,#04101f 62%);border:1px solid var(--line);overflow:hidden}
+.vid::before{content:"";position:absolute;inset:-20% -10% auto auto;width:46%;height:150%;background:var(--hot);opacity:.28;transform:skewX(-24deg)}
+.vid:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;padding:30px}.vid:first-child h3{font-size:clamp(34px,4.6vw,58px)}
+.vid h3,.vid small{position:relative}.vid small{color:#cfe4fb;margin-top:8px;font-size:14px}.vid:hover{border-color:var(--hot)}
+.play{position:absolute;top:18px;left:18px;width:44px;height:44px;background:var(--chrome);clip-path:polygon(18% 8%,92% 50%,18% 92%)}
+.band{background:var(--panel);border-block:1px solid var(--line)}
+.recap{display:grid;grid-template-columns:1fr 1fr;gap:32px}.game>h3{font-size:32px;margin-bottom:12px;color:var(--hot-text)}.game .vid,.game .vid:first-child{aspect-ratio:16/9;grid-area:auto;padding:20px}.game .vid h3{font-size:27px}.game .num{font-size:26px}.sg{--hot:#b8ff06;--hot-text:#b8ff06}.sg .vid{background:linear-gradient(160deg,#3a5200,#0c1200 62%)}.sg .vid small{color:#dbe8b8}
+.recap ol{list-style:none;margin:0;padding:0}.recap li{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.recap .n{font-size:34px;color:var(--hot-text)}.recap li:first-child .n{font-size:54px}.recap li:first-child b{font-size:23px}
+.num{font-variant-numeric:tabular-nums}
+.tag{display:inline-block;background:#ffd21f;color:#000;font-size:13px;font-weight:700;padding:2px 9px}
+.guys{display:grid;grid-template-columns:1fr 1fr;gap:16px}.guy{border:1px dashed #4a5566;padding:26px;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end}.guy h3{font-size:44px}.guy p{color:var(--dim)}
+.lou{border-top:2px solid var(--hot);background:radial-gradient(ellipse 70% 60% at 20% 20%,var(--glow),transparent 70%)}.lou h2{font-size:clamp(48px,10vw,124px);color:var(--chrome);text-shadow:4px 4px 0 #0a4c92}.lou .lead{font-size:20px;color:#cfe4fb;margin:14px 0 28px}
+.lougrid{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;align-items:center}.lougrid .vid,.lougrid .vid:first-child{grid-area:auto;aspect-ratio:16/10}.lougrid .vid h3{font-size:clamp(30px,3.6vw,46px)}.lou ul{list-style:none;margin:10px 0 24px;padding:0}.lou li a{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:52px;text-decoration:none;border-bottom:1px solid var(--line)}.lou li span{color:var(--hot-text);font-weight:700}.lou li a:hover b{text-decoration:underline}
+.th{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}.vid:hover .th{transform:scale(1.04)}.vid:has(.th)::before{display:none}.vid:has(.th)::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 25%,#000000e6 88%)}.vid h3,.vid small,.play{z-index:1}.play{filter:drop-shadow(0 2px 6px #000)}.sgv{display:grid;grid-template-columns:1fr 1fr;gap:16px}.sgv .vid,.sgv .vid:first-child{grid-area:auto;aspect-ratio:16/9;padding:20px}.sgv .vid h3,.sgv .vid:first-child h3{font-size:28px}
+.promo{border-block:2px solid #b8ff06;background:radial-gradient(ellipse at 25% 50%,#b8ff0626,transparent 60%)}
+.promo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.promo img{width:100%;height:auto;mix-blend-mode:lighten}.promo p{color:#b9c0ae;margin:12px 0 24px}
+.promo .btn{border-color:#b8ff06;background:#b8ff06;color:#000}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--dim);font-size:15px}
+.boards{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.boards button{background:transparent;border:1px solid #59633f;min-height:44px;padding:0 18px;font-weight:700;cursor:pointer}.boards button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#000}
+.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-bottom:12px;color:var(--dim)}
+select{background:#12150c;border:1px solid #59633f;min-height:44px;padding:0 12px;color:var(--chrome)}
+table{width:100%;border-collapse:collapse}th{text-align:left;font-size:14px;color:var(--dim);font-weight:600;padding:8px 12px;border-bottom:2px solid var(--hot)}
+td{padding:13px 12px;border-bottom:1px solid var(--line)}th.r,td.r{text-align:right;font-variant-numeric:tabular-nums}
+td.pl{font-family:Impact,"Roboto Condensed",sans-serif;font-style:italic;font-size:24px;width:64px}tr:first-child td{background:#b8ff0618}tr:first-child .pl{color:var(--hot);font-size:36px}
+td.pts{color:var(--hot-text)}td b{font-size:18px}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:44px}.how p+p,.how h2+p{margin-top:14px}.how p{color:var(--dim)}.pm{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pm ul{margin:12px 0 0;padding:0;list-style:none}.pm li{padding:7px 0;border-bottom:1px solid var(--line)}
+.post{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--line)}.post p{color:var(--dim);margin-top:6px}.post time{color:var(--hot-text);font-weight:700}
+@media(max-width:760px){header .wrap{padding:0;flex-direction:column;gap:0}.brand{display:none}.tabs a{flex:1;justify-content:center;padding:0 8px;min-height:50px}.tabs{min-height:50px}
+.vids{grid-template-columns:1fr}.vid,.vid:first-child{grid-column:auto;grid-row:auto;aspect-ratio:16/10;padding:20px}.recap,.lougrid,.promo .wrap,.how{grid-template-columns:1fr;gap:26px}.sgv{grid-template-columns:1fr}.guys{gap:10px}.guy{padding:16px;min-height:150px}.guy h3{font-size:34px}
+section{padding:42px 0}.boards{gap:6px}.boards button{padding:0 10px;font-size:14px;flex:1 1 auto}.post{grid-template-columns:1fr;gap:4px}.hide{display:none}td,th{padding-inline:7px}td.pl{width:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="wrap"><a class="brand" href="#show">Putting From The Rough</a><nav class="tabs" aria-label="Main"><a href="#show" id="t-show">The show</a><a href="#savage-golf" id="t-savage">Savage Golf</a></nav></div></header>
+
+<main id="v-show">
+<div class="hero"><div class="wrap"><img src="pftr.webp" width="1536" height="865" alt="Putting From The Rough. Get it in ya."><h1>Home of the #1 award winning golf arcade show</h1><p>Kory and Rob, a golf arcade cabinet, and whatever happens next.</p><div class="acts"><a class="btn fill" href="#videos" data-jump="videos"><span>Watch the videos</span></a><a class="btn" href="https://www.twitch.tv/pftrlive"><span>Catch us live on Twitch</span></a></div></div></div>
+<section id="videos"><div class="wrap"><div class="top"><h2>Funny stuff first</h2><p>There's plenty more where these came from. <a href="https://www.youtube.com/@puttingfromtherough/videos">See them all on YouTube</a></p></div><div class="vids">
+<a class="vid" href="https://www.youtube.com/watch?v=o5_kfoXaRDI"><img class="th" src="https://i.ytimg.com/vi/o5_kfoXaRDI/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>3 Reaper Almonds and a Shot… Thanks a Lot, Brain</h3><small>1:34</small></a>
+<a class="vid" href="https://www.youtube.com/watch?v=--6SRycbwws"><img class="th" src="https://i.ytimg.com/vi/--6SRycbwws/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>Taking Shots and Catching Hands from Santa</h3><small>1:25</small></a>
+<a class="vid" href="https://www.youtube.com/watch?v=97qEDblE7V0"><img class="th" src="https://i.ytimg.com/vi/97qEDblE7V0/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>White Claws for the boys!!!!</h3><small>0:37</small></a>
+<a class="vid" href="https://www.youtube.com/watch?v=bi4pnolI-gM"><img class="th" src="https://i.ytimg.com/vi/bi4pnolI-gM/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>We love cart girls!!!</h3><small>4:28</small></a>
+<a class="vid" href="https://www.youtube.com/watch?v=uCam8JIn5CM"><img class="th" src="https://i.ytimg.com/vi/uCam8JIn5CM/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>Rob's first PFTR episode</h3><small>1:20</small></a>
+<a class="vid" href="https://www.youtube.com/watch?v=beQfgaXhnkA"><img class="th" src="https://i.ytimg.com/vi/beQfgaXhnkA/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>Highlights from the first Live Stream</h3><small>4:06</small></a>
+</div></div></section>
+<section class="lou" id="big-lou"><div class="wrap"><h2>The Big Lou Show</h2><p class="lead">It's the show everyone has been waiting for!!!</p><div class="lougrid"><a class="vid" href="https://www.youtube.com/watch?v=87Zzr0_nju8"><img class="th" src="https://i.ytimg.com/vi/87Zzr0_nju8/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>The Big Lou Show Christmas Show</h3><small>Latest live, 1:37:45</small></a><div><h3>More Big Lou lives</h3><ul><li><a href="https://www.youtube.com/watch?v=Z9zUrYVRqiE"><b>Season 3 finale</b><span>S03E24</span></a></li><li><a href="https://www.youtube.com/watch?v=M0qi2WBCEcI"><b>Season 3, episode 23</b><span>S03E23</span></a></li><li><a href="https://www.youtube.com/watch?v=QC6wdRl-neM"><b>Season 3, episode 22</b><span>S03E22</span></a></li><li><a href="https://www.youtube.com/watch?v=mkL-fky7Ces"><b>Season 3, episode 21</b><span>S03E21</span></a></li><li><a href="https://www.youtube.com/watch?v=CKBiclndSHA"><b>Where it all started</b><span>Pilot</span></a></li></ul><a class="btn" href="https://www.youtube.com/@puttingfromtherough/search?query=big%20lou"><span>See every Big Lou live</span></a></div></div></div></section>
+<section class="promo"><div class="wrap"><img src="savage-golf.webp" width="1672" height="941" alt="Savage Golf"><div><h2>We made our own golf game</h2><p>Watch us play it, and see how the leaderboards are going to work.</p><a class="btn" href="#savage-golf"><span>Go to Savage Golf</span></a></div></div></section>
+<section><div class="wrap"><div class="top"><h2>Find us</h2></div><div class="links"><a class="btn" href="https://www.youtube.com/@puttingfromtherough"><span>YouTube</span></a><a class="btn" href="https://www.twitch.tv/pftrlive"><span>Twitch</span></a><a class="btn" href="https://www.tiktok.com/@pftrgolf"><span>TikTok</span></a><a class="btn" href="https://www.facebook.com/pftrlive"><span>Facebook</span></a><a class="btn" href="https://discord.gg/h7wWPUsFuf"><span>Discord</span></a></div></div></section>
+</main>
+
+<main id="v-savage" hidden>
+<div class="hero"><div class="wrap"><img src="savage-golf.webp" width="1672" height="941" alt="Savage Golf"><h1>We made our own golf game</h1><p>Arcade golf from Savage Edge, for our community's own cabinets.</p><div class="acts"><a class="btn fill" href="#watch" data-jump="watch"><span>Watch us play it</span></a><a class="btn" href="#boards" data-jump="boards"><span>How ranking works</span></a></div></div></div>
+<section id="watch" class="band"><div class="wrap"><div class="top"><h2>Watch us play it</h2></div><div class="sgv"><a class="vid" href="https://www.youtube.com/watch?v=ccKhLCxchMI"><img class="th" src="https://i.ytimg.com/vi/ccKhLCxchMI/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>Playing Savage Golf</h3><small>From our live streams</small></a><a class="vid" href="https://www.youtube.com/watch?v=wpEWSIvSe3w"><img class="th" src="https://i.ytimg.com/vi/wpEWSIvSe3w/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>Playing Savage Golf</h3><small>From our live streams</small></a><a class="vid" href="https://www.youtube.com/watch?v=uyPZA10xtwA"><img class="th" src="https://i.ytimg.com/vi/uyPZA10xtwA/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>Savage Golf Arcade Test</h3><small>From our live streams</small></a><a class="vid" href="https://www.youtube.com/watch?v=vfJwNnOU0EE"><img class="th" src="https://i.ytimg.com/vi/vfJwNnOU0EE/maxresdefault.jpg" alt="" loading="lazy"><i class="play"></i><h3>Savage Golf Arcade Test</h3><small>From our live streams</small></a></div></div></section>
+<section id="boards"><div class="wrap how"><div><h2>Leaderboards are coming</h2><p>They'll live right here on this page. This is how ranking works.</p><p>Fewest strokes wins. If two rounds tie, more PFTR Points ranks higher. Still tied? Whoever finished first stays on top.</p></div><div><h3>PFTR Points</h3><div class="pm"><ul aria-label="Earns points"><li>+ Fairways and greens</li><li>+ Long putts</li><li>+ Hole-outs</li><li>+ Birdies or better</li></ul><ul aria-label="Costs points"><li>− Water</li><li>− Out of bounds</li><li>− Shanks</li><li>− Three-putts</li></ul></div></div></div></section>
+<section><div class="wrap"><div class="top"><h2>Talk trash with us</h2></div><div class="links"><a class="btn fill" href="https://discord.gg/h7wWPUsFuf"><span>Join the Discord</span></a><a class="btn" href="#show"><span>Back to the show</span></a></div></div></section>
+</main>
+<footer><div class="wrap">Putting From The Rough and Savage Golf, from Savage Edge LLC.</div></footer>
+<script>
+const $=i=>document.getElementById(i);
+document.querySelectorAll('a[href^="http"]').forEach(a=>{if(a.href.includes("puttingfromtherough.com/"))a.target="_top";else{a.target="_blank";a.rel="noopener"}});
+document.querySelectorAll("[data-jump]").forEach(a=>a.onclick=e=>{e.preventDefault();$(a.dataset.jump).scrollIntoView()});
+function view(){const s=location.hash==="#savage-golf";document.body.classList.toggle("savage",s);$("v-show").hidden=s;$("v-savage").hidden=!s;$("t-show").setAttribute("aria-current",s?"false":"page");$("t-savage").setAttribute("aria-current",s?"page":"false");scrollTo({top:0,behavior:"instant"})}
+addEventListener("hashchange",view);view();
+</script></body></html>
